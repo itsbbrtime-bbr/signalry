@@ -6,10 +6,6 @@
         "currentValue": 7182.78,
         "data": [
             {
-                "date": "2025-11-28",
-                "value": 6849.09
-            },
-            {
                 "date": "2025-12-01",
                 "value": 6812.63
             },
@@ -1013,10 +1009,6 @@
         "frequency": "D",
         "currentValue": 24129.5,
         "data": [
-            {
-                "date": "2025-11-28",
-                "value": 23365.69
-            },
             {
                 "date": "2025-12-01",
                 "value": 23275.92
@@ -2026,10 +2018,6 @@
         "currentValue": 26726.39,
         "data": [
             {
-                "date": "2025-11-28",
-                "value": 25434.89
-            },
-            {
                 "date": "2025-12-01",
                 "value": 25342.85
             },
@@ -3037,10 +3025,6 @@
         "frequency": "D",
         "currentValue": 26.8,
         "data": [
-            {
-                "date": "2025-11-28",
-                "value": 16.35
-            },
             {
                 "date": "2025-12-01",
                 "value": 17.24
@@ -4074,10 +4058,6 @@
         "currentValue": 4.61,
         "data": [
             {
-                "date": "2025-11-28",
-                "value": 3.47
-            },
-            {
                 "date": "2025-12-01",
                 "value": 3.54
             },
@@ -5077,10 +5057,6 @@
         "frequency": "Daily",
         "currentValue": 4.85,
         "data": [
-            {
-                "date": "2025-11-28",
-                "value": 4.02
-            },
             {
                 "date": "2025-12-01",
                 "value": 4.09
@@ -6082,10 +6058,6 @@
         "currentValue": 5.24,
         "data": [
             {
-                "date": "2025-11-28",
-                "value": 4.67
-            },
-            {
                 "date": "2025-12-01",
                 "value": 4.74
             },
@@ -7086,10 +7058,6 @@
         "currentValue": 82.24,
         "data": [
             {
-                "date": "2025-11-28",
-                "value": 58.58
-            },
-            {
                 "date": "2025-12-01",
                 "value": 59.47
             },
@@ -8089,10 +8057,6 @@
         "frequency": "Daily",
         "currentValue": 91.8,
         "data": [
-            {
-                "date": "2025-11-28",
-                "value": 64.07
-            },
             {
                 "date": "2025-12-01",
                 "value": 64.22
@@ -9097,10 +9061,6 @@
         "frequency": "Daily",
         "currentValue": 123.5978,
         "data": [
-            {
-                "date": "2025-11-28",
-                "value": 121.0527
-            },
             {
                 "date": "2025-12-01",
                 "value": 120.9862
