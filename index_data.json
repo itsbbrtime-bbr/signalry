@@ -3,12 +3,8 @@
         "id": "SP500",
         "name": "S&P 500",
         "frequency": "D",
-        "currentValue": 7046.57,
+        "currentValue": 7066.17,
         "data": [
-            {
-                "date": "2025-12-11",
-                "value": 6901.0
-            },
             {
                 "date": "2025-12-12",
                 "value": 6827.41
@@ -1008,6 +1004,10 @@
             {
                 "date": "2026-12-10",
                 "value": 7046.57
+            },
+            {
+                "date": "2026-12-11",
+                "value": 7066.17
             }
         ]
     },
@@ -1015,12 +1015,8 @@
         "id": "NASDAQCOM",
         "name": "NASDAQ",
         "frequency": "D",
-        "currentValue": 23334.34,
+        "currentValue": 23587.96,
         "data": [
-            {
-                "date": "2025-12-11",
-                "value": 23593.86
-            },
             {
                 "date": "2025-12-12",
                 "value": 23195.17
@@ -2020,6 +2016,10 @@
             {
                 "date": "2026-12-10",
                 "value": 23334.34
+            },
+            {
+                "date": "2026-12-11",
+                "value": 23587.96
             }
         ]
     },
@@ -2027,12 +2027,8 @@
         "id": "NASDAQ100",
         "name": "NASDAQ-100",
         "frequency": "D",
-        "currentValue": 25980.12,
+        "currentValue": 26312.85,
         "data": [
-            {
-                "date": "2025-12-11",
-                "value": 25686.68
-            },
             {
                 "date": "2025-12-12",
                 "value": 25196.73
@@ -3032,6 +3028,10 @@
             {
                 "date": "2026-12-10",
                 "value": 25980.12
+            },
+            {
+                "date": "2026-12-11",
+                "value": 26312.85
             }
         ]
     },
@@ -3041,10 +3041,6 @@
         "frequency": "D",
         "currentValue": 26.23,
         "data": [
-            {
-                "date": "2025-12-11",
-                "value": 14.85
-            },
             {
                 "date": "2025-12-12",
                 "value": 15.74
@@ -4082,10 +4078,6 @@
         "currentValue": 4.78,
         "data": [
             {
-                "date": "2025-12-11",
-                "value": 3.52
-            },
-            {
                 "date": "2025-12-12",
                 "value": 3.52
             },
@@ -5076,6 +5068,10 @@
             {
                 "date": "2026-12-09",
                 "value": 4.78
+            },
+            {
+                "date": "2026-12-10",
+                "value": 4.78
             }
         ]
     },
@@ -5083,12 +5079,8 @@
         "id": "DGS10",
         "name": "US 10Y Yield",
         "frequency": "Daily",
-        "currentValue": 4.92,
+        "currentValue": 4.93,
         "data": [
-            {
-                "date": "2025-12-11",
-                "value": 4.14
-            },
             {
                 "date": "2025-12-12",
                 "value": 4.19
@@ -6080,6 +6072,10 @@
             {
                 "date": "2026-12-09",
                 "value": 4.92
+            },
+            {
+                "date": "2026-12-10",
+                "value": 4.93
             }
         ]
     },
@@ -6087,12 +6083,8 @@
         "id": "DGS30",
         "name": "US 30Y Yield",
         "frequency": "Daily",
-        "currentValue": 5.31,
+        "currentValue": 5.3,
         "data": [
-            {
-                "date": "2025-12-11",
-                "value": 4.79
-            },
             {
                 "date": "2025-12-12",
                 "value": 4.85
@@ -7084,6 +7076,10 @@
             {
                 "date": "2026-12-09",
                 "value": 5.31
+            },
+            {
+                "date": "2026-12-10",
+                "value": 5.3
             }
         ]
     },
@@ -7093,10 +7089,6 @@
         "frequency": "Daily",
         "currentValue": 84.21,
         "data": [
-            {
-                "date": "2025-12-11",
-                "value": 57.76
-            },
             {
                 "date": "2025-12-12",
                 "value": 57.61
@@ -8097,10 +8089,6 @@
         "frequency": "Daily",
         "currentValue": 101.36,
         "data": [
-            {
-                "date": "2025-12-11",
-                "value": 61.87
-            },
             {
                 "date": "2025-12-12",
                 "value": 62.11
@@ -9109,10 +9097,6 @@
         "frequency": "Daily",
         "currentValue": 124.5892,
         "data": [
-            {
-                "date": "2025-12-11",
-                "value": 119.98
-            },
             {
                 "date": "2025-12-12",
                 "value": 120.1442
