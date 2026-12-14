@@ -3027,7 +3027,7 @@
         "id": "VIXCLS",
         "name": "VIX",
         "frequency": "D",
-        "currentValue": 26.23,
+        "currentValue": 23.25,
         "data": [
             {
                 "date": "2025-12-15",
@@ -4052,6 +4052,10 @@
             {
                 "date": "2026-12-10",
                 "value": 26.23
+            },
+            {
+                "date": "2026-12-11",
+                "value": 23.25
             }
         ]
     },
