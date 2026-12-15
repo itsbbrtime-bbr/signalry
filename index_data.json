@@ -3,7 +3,7 @@
         "id": "SP500",
         "name": "S&P 500",
         "frequency": "D",
-        "currentValue": 7066.17,
+        "currentValue": 6984.58,
         "data": [
             {
                 "date": "2025-12-15",
@@ -1004,6 +1004,10 @@
             {
                 "date": "2026-12-11",
                 "value": 7066.17
+            },
+            {
+                "date": "2026-12-14",
+                "value": 6984.58
             }
         ]
     },
@@ -1011,7 +1015,7 @@
         "id": "NASDAQCOM",
         "name": "NASDAQ",
         "frequency": "D",
-        "currentValue": 23587.96,
+        "currentValue": 23308.75,
         "data": [
             {
                 "date": "2025-12-15",
@@ -2012,6 +2016,10 @@
             {
                 "date": "2026-12-11",
                 "value": 23587.96
+            },
+            {
+                "date": "2026-12-14",
+                "value": 23308.75
             }
         ]
     },
@@ -2019,7 +2027,7 @@
         "id": "NASDAQ100",
         "name": "NASDAQ-100",
         "frequency": "D",
-        "currentValue": 26312.85,
+        "currentValue": 25951.63,
         "data": [
             {
                 "date": "2025-12-15",
@@ -3020,6 +3028,10 @@
             {
                 "date": "2026-12-11",
                 "value": 26312.85
+            },
+            {
+                "date": "2026-12-14",
+                "value": 25951.63
             }
         ]
     },
@@ -3027,7 +3039,7 @@
         "id": "VIXCLS",
         "name": "VIX",
         "frequency": "D",
-        "currentValue": 23.25,
+        "currentValue": 24.61,
         "data": [
             {
                 "date": "2025-12-15",
@@ -4056,6 +4068,10 @@
             {
                 "date": "2026-12-11",
                 "value": 23.25
+            },
+            {
+                "date": "2026-12-14",
+                "value": 24.61
             }
         ]
     },
@@ -4063,7 +4079,7 @@
         "id": "DGS2",
         "name": "US 2Y Yield",
         "frequency": "Daily",
-        "currentValue": 4.78,
+        "currentValue": 4.72,
         "data": [
             {
                 "date": "2025-12-15",
@@ -5056,6 +5072,14 @@
             {
                 "date": "2026-12-10",
                 "value": 4.78
+            },
+            {
+                "date": "2026-12-11",
+                "value": 4.74
+            },
+            {
+                "date": "2026-12-14",
+                "value": 4.72
             }
         ]
     },
@@ -5063,7 +5087,7 @@
         "id": "DGS10",
         "name": "US 10Y Yield",
         "frequency": "Daily",
-        "currentValue": 4.93,
+        "currentValue": 4.86,
         "data": [
             {
                 "date": "2025-12-15",
@@ -6056,6 +6080,14 @@
             {
                 "date": "2026-12-10",
                 "value": 4.93
+            },
+            {
+                "date": "2026-12-11",
+                "value": 4.88
+            },
+            {
+                "date": "2026-12-14",
+                "value": 4.86
             }
         ]
     },
@@ -6063,7 +6095,7 @@
         "id": "DGS30",
         "name": "US 30Y Yield",
         "frequency": "Daily",
-        "currentValue": 5.3,
+        "currentValue": 5.24,
         "data": [
             {
                 "date": "2025-12-15",
@@ -7056,6 +7088,14 @@
             {
                 "date": "2026-12-10",
                 "value": 5.3
+            },
+            {
+                "date": "2026-12-11",
+                "value": 5.26
+            },
+            {
+                "date": "2026-12-14",
+                "value": 5.24
             }
         ]
     },
@@ -9063,7 +9103,7 @@
         "id": "DTWEXBGS",
         "name": "Dollar Index",
         "frequency": "Daily",
-        "currentValue": 124.5892,
+        "currentValue": 125.1602,
         "data": [
             {
                 "date": "2025-12-15",
@@ -10040,6 +10080,26 @@
             {
                 "date": "2026-12-04",
                 "value": 124.5892
+            },
+            {
+                "date": "2026-12-07",
+                "value": 124.5827
+            },
+            {
+                "date": "2026-12-08",
+                "value": 124.7366
+            },
+            {
+                "date": "2026-12-09",
+                "value": 124.5577
+            },
+            {
+                "date": "2026-12-10",
+                "value": 125.2032
+            },
+            {
+                "date": "2026-12-11",
+                "value": 125.1602
             }
         ]
     }
